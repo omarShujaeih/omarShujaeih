@@ -7,15 +7,16 @@ I build web and mobile products, co-founded Selecto and Melviro, and lead tech c
 
 ### Startups
 
-<a href="https://selecto-delicious.omarshujaeih.workers.dev/"><img src="assets/selecto.png" width="412" alt="Selecto: surplus food from restaurants, sold at a discount"></a>
-<a href="https://melvirotech.com"><img src="assets/melviro.png" width="412" alt="Melviro: websites, phone apps, accounting systems and online stores"></a>
+<a href="https://selecto-delicious.omarshujaeih.workers.dev/"><img src="assets/selecto.png" width="415" alt="Selecto: surplus food from restaurants, sold at a discount"></a>&nbsp;&nbsp;
+<a href="https://melvirotech.com"><img src="assets/melviro.png" width="415" alt="Melviro: websites, phone apps, accounting systems and online stores"></a>
 
 ### Selected work
 
-<a href="https://ameerfreshnuts.netlify.app"><img src="assets/ameer.png" width="412" alt="Al Ameer Fresh Nuts: online store"></a>
-<a href="https://muhannafurniture.netlify.app"><img src="assets/muhanna.png" width="412" alt="Muhanna Furniture: furniture showroom"></a>
-<a href="https://saeedstudio.netlify.app"><img src="assets/saeed.png" width="412" alt="Saeed Studio: photography studio"></a>
-<a href="https://beforefly.netlify.app"><img src="assets/beforefly.png" width="412" alt="Before You Fly: travel dashboard, team project"></a>
+<a href="https://ameerfreshnuts.netlify.app"><img src="assets/ameer.png" width="415" alt="Al Ameer Fresh Nuts: online store"></a>&nbsp;&nbsp;
+<a href="https://muhannafurniture.netlify.app"><img src="assets/muhanna.png" width="415" alt="Muhanna Furniture: furniture showroom"></a>
+
+<a href="https://saeedstudio.netlify.app"><img src="assets/saeed.png" width="415" alt="Saeed Studio: photography studio"></a>&nbsp;&nbsp;
+<a href="https://beforefly.netlify.app"><img src="assets/beforefly.png" width="415" alt="Before You Fly: travel dashboard, team project"></a>
 
 **I work with** JavaScript, React, Flutter, Python, Java, Supabase, Firebase and MySQL.
 
