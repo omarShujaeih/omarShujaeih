@@ -20,6 +20,8 @@ I build web and mobile products, co-founded Selecto and Melviro, and lead tech c
 <a href="https://saeedstudio.netlify.app"><img src="assets/saeed.png" width="415" alt="Saeed Studio: photography studio"></a>&nbsp;&nbsp;
 <a href="https://beforefly.netlify.app"><img src="assets/beforefly.png" width="415" alt="Before You Fly: travel dashboard, team project"></a>
 
+<a href="https://omarshujaeih.dev/#work"><img src="assets/flight-delays.png" width="846" alt="Flight Delay Prediction: predicts delayed days at five European airports, with Python and scikit-learn. Data science, team project"></a>
+
 **I work with** JavaScript, React, Flutter, Python, Java, Supabase, Firebase and MySQL.
 
 [omarshujaeih.dev](https://omarshujaeih.dev) · [LinkedIn](https://www.linkedin.com/in/omar-shujaeih) · [omarshujaeih@gmail.com](mailto:omarshujaeih@gmail.com)
