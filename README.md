@@ -12,6 +12,8 @@ I build web and mobile products, co-founded Selecto and Melviro, and lead tech c
 
 ### Selected work
 
+<a href="https://github.com/omarShujaeih/REdrive-"><img src="assets/redrive.png" width="846" alt="Redrive: car rental platform for Palestine, with online booking and price estimates. Team project"></a>
+
 <a href="https://ameerfreshnuts.netlify.app"><img src="assets/ameer.png" width="415" alt="Al Ameer Fresh Nuts: online store"></a>&nbsp;&nbsp;
 <a href="https://muhannafurniture.netlify.app"><img src="assets/muhanna.png" width="415" alt="Muhanna Furniture: furniture showroom"></a>
 

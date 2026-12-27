@@ -1,0 +1,1 @@
+Car photos in `redrive.png` come from Wikimedia Commons (Alexander Migl, Alexander-93), CC BY-SA 4.0. Details: [Redrive photo credits](https://github.com/omarShujaeih/REdrive-/blob/main/client/src/assets/hero/CREDITS.md).
