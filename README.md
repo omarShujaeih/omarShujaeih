@@ -1,18 +1,21 @@
-### From idea to product.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="846" alt="From idea to product. Omar Shujaeih, software developer and startup co-founder">
+</picture>
 
-I'm Omar. I build web and mobile products, co-founded Selecto and Melviro, and lead tech communities in Palestine.
+I build web and mobile products, co-founded Selecto and Melviro, and lead tech communities in Palestine.
 
-**Startups**
+### Startups
 
-- **Selecto**: surplus food from restaurants, sold at a discount instead of thrown away. I lead the technology.
-- **[Melviro](https://melvirotech.com)**: websites, phone apps, accounting systems and online stores.
+<a href="https://selecto-delicious.omarshujaeih.workers.dev/"><img src="assets/selecto.png" width="412" alt="Selecto: surplus food from restaurants, sold at a discount"></a>
+<a href="https://melvirotech.com"><img src="assets/melviro.png" width="412" alt="Melviro: websites, phone apps, accounting systems and online stores"></a>
 
-**Selected work**
+### Selected work
 
-- [Al Ameer Fresh Nuts](https://ameerfreshnuts.netlify.app): online store for a nut roastery
-- [Muhanna Furniture](https://muhannafurniture.netlify.app): Arabic catalog for a furniture showroom
-- [Saeed Studio](https://saeedstudio.netlify.app): site and booking for a photography studio
-- [Before You Fly](https://beforefly.netlify.app): travel readiness dashboard with seven public APIs, a team project
+<a href="https://ameerfreshnuts.netlify.app"><img src="assets/ameer.png" width="412" alt="Al Ameer Fresh Nuts: online store"></a>
+<a href="https://muhannafurniture.netlify.app"><img src="assets/muhanna.png" width="412" alt="Muhanna Furniture: furniture showroom"></a>
+<a href="https://saeedstudio.netlify.app"><img src="assets/saeed.png" width="412" alt="Saeed Studio: photography studio"></a>
+<a href="https://beforefly.netlify.app"><img src="assets/beforefly.png" width="412" alt="Before You Fly: travel dashboard, team project"></a>
 
 **I work with** JavaScript, React, Flutter, Python, Java, Supabase, Firebase and MySQL.
 
