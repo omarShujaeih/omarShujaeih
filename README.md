@@ -3,12 +3,11 @@
   <img src="assets/banner-light.png" width="846" alt="From idea to product. Omar Shujaeih, software developer and startup co-founder">
 </picture>
 
-I build web and mobile products, co-founded Selecto and Melviro, and lead tech communities in Palestine.
+I build web and mobile products, co-founded Selecto, and lead tech communities in Palestine.
 
-### Startups
+### Startup
 
-<a href="https://selecto-delicious.omarshujaeih.workers.dev/"><img src="assets/selecto.png" width="415" alt="Selecto: surplus food from restaurants, sold at a discount"></a>&nbsp;&nbsp;
-<a href="https://melvirotech.com"><img src="assets/melviro.png" width="415" alt="Melviro: websites, phone apps, accounting systems and online stores"></a>
+<a href="https://selecto-delicious.omarshujaeih.workers.dev/"><img src="assets/selecto.png" width="846" alt="Selecto: surplus food from restaurants, sold at a discount"></a>
 
 ### Selected work
 
